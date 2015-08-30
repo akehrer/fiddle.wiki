@@ -30,7 +30,7 @@ Assuming you've already installed Python 3 (with pip) and [homebrew](http://brew
 
         pip3 install cx_freeze
 
-## Ubunutu
+## Ubuntu
 Assuming you've already installed Python 3 (with pip):
 - Install PyQt4 and QScintilla:
 
