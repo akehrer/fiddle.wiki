@@ -2,6 +2,8 @@
 If an executable is not available for your system, or you wish to run from the source code, the following should get you going.
 
 ## Windows
+_Windows builds should be available on the [Releases](https://github.com/akehrer/fiddle/releases) page._
+
 Assuming you've already installed Python 3 (with pip):
 - Install the appropriate PyQt4 from [here](https://www.riverbankcomputing.com/software/pyqt/download)
 - Install the application requirements (you may want to do this in a virtual environment):
